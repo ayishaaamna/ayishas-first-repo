@@ -1,0 +1,12 @@
+*
+h1,h3{
+    color:brown(10, 97, 68);
+    font-size: large;
+    font-style: italic;
+}
+h2,h4{
+    color:beige
+}
+body{
+    background-color:chocolate ;(0, 0, 255, 0.323)
+}
